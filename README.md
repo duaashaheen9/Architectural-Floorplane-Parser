@@ -1,6 +1,6 @@
 # Architectural Floorplan Parser (Phase 1: YOLO + Segmentation)
 
-![demo](labeled_floorplan.png)
+![demo](photo_2026-10-25_21-31-14.jpg)
 <!-- Better: put an input plan and its labeled output side by side, or a short GIF. -->
 
 Phase 1 of a two-phase team graduation project. It converts a floor-plan image into structured room data (JSON). Phase 2, [Transformer-Driven-Network-Architect](https://github.com/duaashaheen9/Transformer-Driven-Network-Architect), uses that JSON to design a wired network with VLAN zoning.
@@ -72,7 +72,7 @@ Example response (shortened):
 ## Model weights
 
 The pipeline needs two files: the trained segmentation model and the YOLO checkpoint `best.pt`.
-Download: [add your link here].
+Download: [].
 
 ## Method
 
