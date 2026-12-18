@@ -1,6 +1,6 @@
 # Architectural Floorplan Parser (Phase 1: YOLO + Segmentation)
 
-![demo](photo_2026-10-25_21-31-14.jpg)
+![demo](labeled_floorplan.png)
 <!-- Better: put an input plan and its labeled output side by side, or a short GIF. -->
 
 Phase 1 of a two-phase team graduation project. It converts a floor-plan image into structured room data (JSON). Phase 2, [Transformer-Driven-Network-Architect](https://github.com/duaashaheen9/Transformer-Driven-Network-Architect), uses that JSON to design a wired network with VLAN zoning.
