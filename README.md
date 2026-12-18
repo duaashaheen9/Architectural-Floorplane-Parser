@@ -72,7 +72,7 @@ Example response (shortened):
 ## Model weights
 
 The pipeline needs two files: the trained segmentation model and the YOLO checkpoint `best.pt`.
-Download: [].
+Download: [weight/best.pt].
 
 ## Method
 
